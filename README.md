@@ -8,6 +8,7 @@ A 7-page Power BI report on the sales, profit and delivery performance of a glob
 - **Tools:** Power BI Desktop (Power Query, data model, DAX)
 - **Data:** "DataCo Smart Supply Chain for Big Data Analysis" from Kaggle. 180,519 order items, 65,752 orders, 20,652 customers and 118 products
 - **Full report (PDF):** [DataCo_Business_Insights_Report.pdf](DataCo_Business_Insights_Report.pdf)
+- **Power BI file:** [dataco-business-insights.pbix](dataco-business-insights.pbix). Open it in Power BI Desktop (free, Windows only) to see the data model, relationships and DAX measures.
 - **How to read it:** each page has Year, Market and Customer Segment slicers. A clickable Home page links to every section.
 
 ## What the report answers
@@ -59,6 +60,7 @@ The hardest parts for me were writing DAX measures and setting up the relationsh
 ## Files
 - `DataCo_Business_Insights_Report.pdf`: the 7-page report
 - `executive_summary.png`: screenshot of the Executive Summary page
+- `dataco-business-insights.pbix`: the Power BI file
 
 ## Author
 Karan | [LinkedIn](https://www.linkedin.com/in/karansinghbudhathoki/)
